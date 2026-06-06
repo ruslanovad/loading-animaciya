@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #050505; /* To'q qora fon */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.loader-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Aylanayotgan halqalar */
+.ring {
+    width: 200px;
+    height: 200px;
+    border: 0px solid #262626;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.ring:nth-child(1) {
+    border-bottom-width: 8px;
+    border-color: #00ff0a; /* Yashil neon */
+    animation: rotate1 2s linear infinite;
+}
+
+.ring:nth-child(2) {
+    border-right-width: 8px;
+    border-color: #ff0057; /* Pushti neon */
+    animation: rotate2 2s linear infinite;
+}
+
+.ring:nth-child(3) {
+    border-top-width: 8px;
+    border-color: #fffd33; /* Sariq neon */
+    animation: rotate3 2s linear infinite;
+}
+
+/* Animatsiya harakatlari */
+@keyframes rotate1 {
+    0% { transform: rotateX(35deg) rotateY(-45deg) rotateZ(0deg); }
+    100% { transform: rotateX(35deg) rotateY(-45deg) rotateZ(360deg); }
+}
+
+@keyframes rotate2 {
+    0% { transform: rotateX(50deg) rotateY(10deg) rotateZ(0deg); }
+    100% { transform: rotateX(50deg) rotateY(10deg) rotateZ(360deg); }
+}
+
+@keyframes rotate3 {
+    0% { transform: rotateX(-35deg) rotateY(55deg) rotateZ(0deg); }
+    100% { transform: rotateX(-35deg) rotateY(55deg) rotateZ(360deg); }
+}
+
+/* Markazdagi matn */
+.loading-text {
+    color: white;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
